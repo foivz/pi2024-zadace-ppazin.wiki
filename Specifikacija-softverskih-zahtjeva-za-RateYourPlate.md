@@ -202,28 +202,28 @@ U budućim verzijama planirana je realizacija zahtjeva:
 
 # 4. Nefunkcionalni zahtjevi 
 ## 4.1. Izgled softvera
-NFZ-1 – Sustav će pratiti paletu ljubičastih, rozih i plavih boja.
-NFZ-2 – Sustav će koristiti moderan i korporativan stil grafičkog sučelja.
-NFZ-3 – Sustav će koristiti ikone elemenata jela, zaposlenika, studenata i računa.
+* NFZ-1 – Sustav će pratiti paletu ljubičastih, rozih i plavih boja.
+* NFZ-2 – Sustav će koristiti moderan i korporativan stil grafičkog sučelja.
+* NFZ-3 – Sustav će koristiti ikone elemenata jela, zaposlenika, studenata i računa.
 
 ## 4.2. Upotrebljivost softvera
-NFZ-3 – Sustav će omogućiti AutoFill prilikom unosa podataka koji se ponavljaju.
-NFZ-4 – Sustav će upozoriti korisnika prilikom unosa pogrešnog tipa podatka.
-NFZ-5 – Sustav će prekinuti dodjelu poklon bodova kad korisnik preda praznu formu za ocjenjivanje.
+* NFZ-3 – Sustav će omogućiti AutoFill prilikom unosa podataka koji se ponavljaju.
+* NFZ-4 – Sustav će upozoriti korisnika prilikom unosa pogrešnog tipa podatka.
+* NFZ-5 – Sustav će prekinuti dodjelu poklon bodova kad korisnik preda praznu formu za ocjenjivanje.
 
 ## 4.3. Performanse softvera
-NFZ-5 – Sustav će cijene menija izračunati s preciznošću od 2 decimalna mjesta.
-NFZ-6 – Sustav će biti dostupan svaki dan u godini.
-NFZ-7 – Sustav će omogućiti promjenu kapaciteta pohrane.
+* NFZ-5 – Sustav će cijene menija izračunati s preciznošću od 2 decimalna mjesta.
+* NFZ-6 – Sustav će biti dostupan svaki dan u godini.
+* NFZ-7 – Sustav će omogućiti promjenu kapaciteta pohrane.
 
 ## 4.4. Izvođenje softvera i okruženje
-NFZ-8 – Sustav će se izvoditi na računalima s Windows 10, Windows 7, Mac ili Linux operacijskim sustavom i mobilnim telefonima. 
-NFZ-9 – Sustav će pristupati studentskim podatcima pomoću ISSP sustava radi provjere studentskih prava.
+* NFZ-8 – Sustav će se izvoditi na računalima s Windows 10, Windows 7, Mac ili Linux operacijskim sustavom i mobilnim telefonima. 
+* NFZ-9 – Sustav će pristupati studentskim podatcima pomoću ISSP sustava radi provjere studentskih prava.
 
 ## 4.5. Sigurnost i privantost
-NFZ-9 – Sustav će omogućiti zaštitu podataka koji se unose prilikom prijave korisnika.
-NFZ-10 – Sustav će provjeravati studentske podatke pomoću Informacijskog sustava studentskih prava.
-NFZ-11 – Izračun cijene jednog menija bit će u skladu s poreznim zakonima.
+* NFZ-9 – Sustav će omogućiti zaštitu podataka koji se unose prilikom prijave korisnika.
+* NFZ-10 – Sustav će provjeravati studentske podatke pomoću Informacijskog sustava studentskih prava.
+* NFZ-11 – Izračun cijene jednog menija bit će u skladu s poreznim zakonima.
 
 ## 4.6. Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
