@@ -229,3 +229,15 @@ NFZ-11 – Izračun cijene jednog menija bit će u skladu s poreznim zakonima.
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 # 5. Skice zaslona
+
+![Untitled Project](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/e461a1bc-3aad-449f-9ec5-c15e749447c4)
+
+![studenti](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/dc7f9192-1a65-4eb6-bad8-0e589f74434a)
+
+![Radnik](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/29ceb80c-230b-4367-95f6-28f3fa211ca2)
+
+![Izbor menija](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/58a2b146-b69d-4beb-9731-33fe67faa24f)
+
+![Status](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/5fcc66b2-12c8-4a5f-8f68-2f1049aca4dc)
+
+![Ocjenjivanje](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/c00393de-45ce-4752-af3d-30483b8f2736)
