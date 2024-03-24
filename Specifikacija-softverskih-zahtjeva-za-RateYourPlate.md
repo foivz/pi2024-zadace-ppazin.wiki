@@ -241,3 +241,5 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ![Status](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/5fcc66b2-12c8-4a5f-8f68-2f1049aca4dc)
 
 ![Ocjenjivanje](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/c00393de-45ce-4752-af3d-30483b8f2736)
+
+![Izvjestaji](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/a6bc9fbf-6a49-4645-876b-75682f1e96fe)
