@@ -1,3 +1,13 @@
+<h1 align="center">Specifikacija softverskih zahtjeva za RateYourPlate </h1>
+<h2 align="center"> Sustav za praćenje narudžbi u studentskom restoranu <h2>
+
+<p align="right">
+Kolegij: Programsko inženjerstvo <br>
+Akademska godina: 2023/2024 <br>
+Autor: Paula Pažin <br>
+Datum: 20/3/2024 <br>
+</p>
+
 # 1. Uvod 
 ## 1.1. Svrha
 Svrha SRS dokumenta je specificirati i opisati zahtjeve za praćenje narudžbi u studentskom restoranu. Dokument je rađen prema korisničkim zahtjevima vlasnika restorana. Dokument je namijenjen pretežno programerima i dizajnerima koji osmišljavaju i razvijaju softver, testerima koji provjeravaju funkcije i samo softversko rješenje, te također naručiteljima softvera.
