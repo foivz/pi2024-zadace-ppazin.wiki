@@ -1,9 +1,16 @@
-<h1 align="center">2. Specifikacija dizajna programskog proizvoda RateYourPlate</h1>
-<h2 align="center"> Sustav za praćenje narudžbi u studentskom restoranu <h2>
-
-<p align="right">
-Kolegij: Programsko inženjerstvo <br>
-Akademska godina: 2023/2024 <br>
-Autor: Paula Pažin <br>
-Datum: 17/4/2024 <br>
-</p>
+# 2. Specifikacija dizajna programskog proizvoda RateYourPlate
+## 2.1. Opis slučajeva korištenja
+## 2.2. Specifikacija slučaja korištenja <naziv>
+### 2.2.1. Detaljna specifikacija UC1
+### 2.2.2. Skice ekrana uključenih u UC1
+### 2.2.3. Dijagram slijeda UC1
+### 2.2.4. Dijagram aktivnosti UC1
+### 2.2.5. Dijagram klasa UC1
+## 2.3. Specifikacija slučaja korištenja <naziv>
+### 2.3.1. Detaljna specifikacija UC1
+### 2.3.2. Skice ekrana uključenih u UC1
+### 2.3.3. Dijagram slijeda UC1
+### 2.3.4. Dijagram aktivnosti UC1
+### 2.3.5. Dijagram klasa UC1
+## 2.4. Kompletan dijagram klasa
+## 2.5. Kompletan model podataka (ERA dijagram)
