@@ -1,5 +1,8 @@
 # 2. Specifikacija dizajna programskog proizvoda RateYourPlate
+Sustav će omogućiti unos stavki menija samo vlasnicima restorana.
+Sustav će omogućiti izradu izvještaja popisa jela koje su studenti ocijenili.
 ## 2.1. Opis slučajeva korištenja
+
 ## 2.2. Specifikacija slučaja korištenja <naziv>
 ### 2.2.1. Detaljna specifikacija UC1
 ### 2.2.2. Skice ekrana uključenih u UC1
