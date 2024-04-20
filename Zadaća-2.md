@@ -64,3 +64,4 @@ Alternativni procesi | (1-2) kao i standarsni proces <br/>
 ![CD0Svepng](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/98801ae8-4ba5-466c-b957-07dc924bcced)
 
 ## 2.5. Kompletan model podataka (ERA dijagram)
+![ERsve](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/703d1cc5-a0a2-463a-88ca-63278a5031be)
