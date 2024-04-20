@@ -52,6 +52,8 @@ Alternativni procesi | (1-2) kao i standarsni proces <br/>
 ![SkicaRecenzija2](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/4db24846-f0a0-400c-91e9-42b6ace4df49)
 
 ### 2.3.3. Dijagram slijeda - Prikaz rezultata ocjenjivanja narudžbi
+![DSRecenzija](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/189d259d-cda6-452e-b5a2-dbb94bc5d625)
+
 ### 2.3.4. Dijagram aktivnosti - Prikaz rezultata ocjenjivanja narudžbi
 ### 2.3.5. Dijagram klasa - Prikaz rezultata ocjenjivanja narudžbi
 ## 2.4. Kompletan dijagram klasa
