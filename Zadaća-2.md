@@ -23,6 +23,9 @@ Alternativni procesi | (1-5) kao i standarsni proces <br/>
 (6) Podatci nisu pohranjeni <br/>
 (7) Sustav šalje poruku o neispravnom unosu<br/>
 ### 2.2.2. Skice ekrana uključenih - Unos stavki menija
+![SkicaUnos1](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/89823bca-98d4-4a4e-83b4-08fd9394f617)
+![SkicaUnos](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/c2151f0e-07e6-4ab7-b4ae-45ecec17060b)
+
 ### 2.2.3. Dijagram slijeda - Unos stavki menija
 ### 2.2.4. Dijagram aktivnosti - Unos stavki menija
 ### 2.2.5. Dijagram klasa - Unos stavki menija
