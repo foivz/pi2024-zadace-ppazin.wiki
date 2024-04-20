@@ -31,6 +31,8 @@ Alternativni procesi | (1-5) kao i standarsni proces <br/>
 
 U odabran slučaj korištenja uključena su dva sudionika - vlasnik i RateYourPlate. Okidač slučaja korištenja je vlasnik pa početni čvor pripada u njegovu domenu odgovornosti. Vlasnik otvara formu za unos podataka te odabire željeni datum unosa menija. Sustav potom prikazuje formu za unos dnevnog menija odabranog datuma. Vlasnik potom unosi podatke za meni jedan te odabire gumb unesi. Sustav preuzima podatke vezane uz unesen meni te vrši provjeru ispravnosti istih. Ukoliko podatci nisu ispravni u varijablu IspravanUnos bilježi se bool vrijednost false koju sustav vraća u formu unosa. Forma potom šalje poruku o neispravnosti unesenih podataka i ti podatci se ne spremaju u repozitorij. Ukoliko su podatci ispravni sustav stvara novi dnevni meni sa unesenim podatcima vezanim uz isti. Unose se podatci za tri dnevna menija. Nakon unosa u repozitorij varijabla IspravnostUnosa vraća vrijednost True te potom forma šalje poruku o uspješnom unosu, a u repozitoriju su pohranjene informacije o unesenom dnevnom meniju za određen datum.
 ### 2.2.4. Dijagram aktivnosti - Unos stavki menija
+![DAUnos](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/215d5286-f924-4797-9d23-e7e175108eb4)
+
 ### 2.2.5. Dijagram klasa - Unos stavki menija
 ## 2.3. Specifikacija slučaja korištenja - Prikaz rezultata ocjenjivanja narudžbi
 ### 2.3.1. Detaljna specifikacija - Prikaz rezultata ocjenjivanja narudžbi
