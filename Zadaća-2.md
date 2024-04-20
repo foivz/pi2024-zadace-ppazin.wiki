@@ -34,6 +34,8 @@ U odabran slučaj korištenja uključena su dva sudionika - vlasnik i RateYourPl
 ![DAUnos](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/215d5286-f924-4797-9d23-e7e175108eb4)
 
 ### 2.2.5. Dijagram klasa - Unos stavki menija
+![DKUnos](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/c6375dbc-cf5f-42e5-87be-31c46e48db71)
+
 ## 2.3. Specifikacija slučaja korištenja - Prikaz rezultata ocjenjivanja narudžbi
 ### 2.3.1. Detaljna specifikacija - Prikaz rezultata ocjenjivanja narudžbi
 ### 2.3.2. Skice ekrana uključenih - Prikaz rezultata ocjenjivanja narudžbi
