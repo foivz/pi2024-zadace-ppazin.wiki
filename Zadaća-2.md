@@ -1,6 +1,5 @@
 # 2. Specifikacija dizajna programskog proizvoda RateYourPlate
-Sustav će omogućiti unos stavki menija samo vlasnicima restorana.
-Sustav će omogućiti izradu izvještaja popisa jela koje su studenti ocijenili.
+
 ## 2.1. Opis slučajeva korištenja
 ![UseCase](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/b603a7eb-bbe0-4111-a1c3-0b54fcda1ac6)
 
