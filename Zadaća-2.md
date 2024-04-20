@@ -6,6 +6,7 @@ Sustav će omogućiti izradu izvještaja popisa jela koje su studenti ocijenili.
 
 Unutar prikazanog dijagrama slučaja korištenja nalaze se svi prioritetni zahtjevi koji su planirani u početnoj verziji aplikacije. Između "Unos podataka za priajvu studenata" i "Odabiranje jednog menija" imamo vezu `<<include>>` jer se odabiranje jednog menija može provesti samo ukoliko je student prethodno prijavljen u sustav. Također između "Odabiranje jednog menija" i "Ocjenjivanje narudžbe" postoji veza `<<include>>` jer student ne može ocijeniti narudžbu ako nije odabrao i naručio meni. "Ocjenjivanje narudžbe" opisano je s tri funkcionalna zahtjeva koji definiraju ograničenja i uvjete vezane uz ocjenjivanje. Nadalje postoji veza `<<include>>` između "Ocjenjivanje narudžbe" i "Prikazivanje rezultata ocjenjivanja" iz razloga što se prikazivanje rezultata ocjenjivanja ne može izvesti ako narudžbe prethodno nisu ocjenjivane. Naposlijetku postoji veza `<<include>>` između "Unos podataka za prijavu zaposlenika" i "Unos stavki menija" jer vlasnik restorana ima pristup unosu podataka tek nakon što se prijavi u sustav.
 ## 2.2. Specifikacija slučaja korištenja - Unos stavki menija
+### 2.2.1. Detaljna specifikacija - Unos stavki menija
 Kratki opis | Vlasnici studentskog restorana trebaju moći samostalno unositi nove podatke o stavkama dnevnih menija te definirati cijene istih.<br/>
 Sudionici | Vlasnik<br/>
 Okidači | Vlasnik pristupa formi za unos podataka o dnevnim menijima<br/>
@@ -21,7 +22,6 @@ Standardni proces | (1) Vlasnik pristupa formi za unos podataka o dnevnim meniji
 Alternativni procesi | (1-5) kao i standarsni proces <br/>
 (6) Podatci nisu pohranjeni <br/>
 (7) Sustav šalje poruku o neispravnom unosu<br/>
-### 2.2.1. Detaljna specifikacija - Unos stavki menija
 ### 2.2.2. Skice ekrana uključenih - Unos stavki menija
 ### 2.2.3. Dijagram slijeda - Unos stavki menija
 ### 2.2.4. Dijagram aktivnosti - Unos stavki menija
